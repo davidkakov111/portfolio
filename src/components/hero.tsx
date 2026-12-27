@@ -40,9 +40,10 @@ export default function Hero() {
                     color: "text.secondary",
                     m: 0,
                     pt: 1,
+                    textAlign: "center"
                 }}
             >
-                Full-Stack Developer | TypeScript · Node.js · React · Angular · Next.js
+                Full-Stack Developer | TypeScript · Node.js · React · Next.js · Angular
             </Box>
 
             {/* 3D object */}

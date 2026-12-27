@@ -31,11 +31,9 @@ export default function About() {
                         color: "text.secondary",
                     }}
                 >
-                    I’m David Kovacs — a Full-Stack Developer specialized in the TypeScript and JavaScript
-                    ecosystem. I build AI-powered, scalable web applications and workflow automation systems 
-                    that reduce manual work and improve operational efficiency. My experience spans modern 
-                    SaaS platforms, Web3 applications, and software for the space industry, always focusing 
-                    on delivering measurable business value.
+                    I’m David Kovacs — a Full-Stack Developer working primarily in the TypeScript and JavaScript
+                    ecosystem. My experience spans the software development lifecycle, with projects 
+                    in the space industry and commercial applications across areas such as SaaS, Web3 and AI.
                 </Typography>
             </Container>
         </Box>

@@ -20,7 +20,7 @@ export default function Contact() {
                 Contact Me
             </Typography>
             <Typography variant="body1" mb={5}>
-                Interested in working together or have a question? I’m available as an employee, freelancer, or contractor. Click the button below to send me an email directly.
+                Interested in working together or have a question? I'm available as a contractor, freelancer, or employee. Click the button below to email me directly.
             </Typography>
 
             <Grid container justifyContent="center">

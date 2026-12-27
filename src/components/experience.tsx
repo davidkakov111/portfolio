@@ -19,14 +19,14 @@ const experiences = [
         company: "Skyint Ltd.",
         logo: "/skyintio_logo.png",
         period: "Apr 2025 - Present",
-        summary: "At Skyint Ltd., a company delivering software for the European Space Agency and commercial clients, I contribute to multiple full-stack software projects ranging from lab workflow automation to space industry applications. My work includes architecting scalable systems, automating complex business processes, and building solutions that improve operational efficiency and reduce manual work.",
+        summary: "At Skyint Ltd., I contribute to software development projects for the European Space Agency and commercial clients, including a satellite testing application for the space industry and commercial software applications.",
         description: {listItems: [
-            'Contributed to multiple commercial and ESA-related software projects, developing scalable full-stack applications within the TypeScript ecosystem.',
-            'Developed software for a distributed microservice architecture using asynchronous communication, well-defined service interfaces, and scalable backend design.',
-            'Worked with PostgreSQL and TimescaleDB to design and optimize data models for complex business and engineering domains.',
-            'Gained experience with ECSS engineering documentation, proposal workflows, and software development practices used in the space industry.',
-            'Architected and developed an environmental laboratory automation platform, reducing reporting and data processing time by over 50% through workflow automation and document generation.',
-            'Built production-ready software with a strong focus on maintainability, automated workflows, testing, documentation, and long-term scalability.'
+            "Developed the host-side software platform for a satellite avionics testing system, primarily building TypeScript Node.js backend services alongside its React frontend.",
+            "Architected a modular microservice platform with clearly separated services and asynchronous inter-service communication through a message bus.",
+            "Implemented data storage and management using PostgreSQL with TimescaleDB extension, including time-series storage for test events and measurements.",
+            "Developed Metrix, a commercial laboratory workflow application for field data collection, automated report generation and measurement analysis, reducing manual reporting and data processing time by over 50%.",
+            "Designed and developed Skyint's website.",
+            "Worked with ECSS engineering standards and contribute to technical documentation, software specifications, verification documentation and proposal preparation for space-industry projects.",
         ], techStack: ['TypeScript', 'Next.js', 'React', 'Node.js', 'PostgreSQL', 'Prisma', 'Docker']},
     },
     {
@@ -34,15 +34,14 @@ const experiences = [
         company: "Nexon",
         logo: "/nexonity.webp",
         period: "Jun 2024 - Sep 2024",
-        summary: "As a freelance backend developer, I built the scalable backend for Nexonity, a gamified location-based community app. I designed secure systems to support thousands of users, integrated in-app currency and rewards, and delivered features that boosted engagement, retention, and monetization for an influencer-driven platform.",
+        summary: "As a freelance backend developer, I developed the backend for Nexonity, a gamified location-based community app designed to support thousands of users. My work included user management, location-based features, in-app currency and rewards, and push notifications.",
         description: {listItems: [
-            'Developed a modular, scalable backend using Node.js, NestJS, and PostgreSQL to support thousands of concurrent users.',
-            'Implemented secure user registration and profile systems to protect user data and ensure smooth onboarding.',
-            'Designed and managed complex data relationships with Prisma ORM for storing user activity, rewards, and in-app currency balances.',
-            'Integrated geographical task restrictions, enabling location-based challenges and personalized rewards.',
-            'Developed a push notification system that increased user engagement and retention.',
-            'Built a CI/CD pipeline with Docker to streamline deployment and ensure fast iteration cycles.',
-            'Optimized backend performance, reliability, and scalability to handle a rapidly growing community platform.'
+            'Developed a modular backend using Node.js, NestJS and PostgreSQL.',
+            'Implemented user registration, authentication and profile management.',
+            'Designed database models and relationships with Prisma ORM for user activity, rewards and in-app currency.',
+            'Implemented location-based task restrictions and personalized rewards.',
+            'Developed a push notification system.',
+            'Set up Docker-based CI/CD pipelines.',
         ], techStack: ['Node.js', 'NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Docker']},
     },
     {
@@ -54,7 +53,7 @@ const experiences = [
         description: {listItems: [
             'Developed a custom CMS (similar to WordPress) in Angular, enabling non-technical users to build and fully customize their own eCommerce webshops through an admin panel.',
             'Designed and implemented scalable backend systems with Node.js, integrating both MySQL and PostgreSQL databases.',
-            'Developed a community-focused platform with its own search engine, database of local websites, and interactive games tied to local folk traditions—strengthening engagement within the community ecosystem.',
+            'Developed a community-focused platform with its own search engine, database of local websites, and interactive games tied to local folk traditions.',
             'Built and customized webshops and integrations to automate order processing with external factories, reducing manual work and interventions to nearly zero.',
             'Maintained clean, scalable codebases and delivered reliable production-ready systems across multiple projects.'
         ], techStack: ['TypeScript', 'Angular', 'Node.js', 'WP', 'PostgreSQL', 'MySQL']},
