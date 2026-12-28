@@ -7,17 +7,31 @@ import {
   TimelineDot,
   TimelineOppositeContent,
 } from "@mui/lab";
-import { Box, Typography, Card, CardContent, Button, Chip } from "@mui/material";
+import { Box, Typography, Card, CardContent, Button, Chip, Link } from "@mui/material";
 import { useState } from "react";
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import ExpandLessIcon from "@mui/icons-material/ExpandLess";
 
+type Experience = {
+    role: string;
+    company: string;
+    logo: string;
+    link: string;
+    period: string;
+    summary: string;
+    description: {
+        listItems: string[];
+        techStack: string[];
+    };
+};
+
 // Example data
-const experiences = [
+const experiences: Experience[] = [
     {
         role: "Full Stack Developer",
         company: "Skyint Ltd.",
         logo: "/skyintio_logo.png",
+        link: "https://www.skyint.io/",
         period: "Apr 2025 - Present",
         summary: "At Skyint Ltd., I contribute to software development projects for the European Space Agency and commercial clients, including a satellite testing application for the space industry and commercial software applications.",
         description: {listItems: [
@@ -33,6 +47,7 @@ const experiences = [
         role: "Backend Developer (Freelance)",
         company: "Nexon",
         logo: "/nexonity.webp",
+        link: "https://play.google.com/store/apps/details?id=ro.nexon.nexoncommunity&hl=en",
         period: "Jun 2024 - Sep 2024",
         summary: "As a freelance backend developer, I developed the backend for Nexonity, a gamified location-based community app designed to support thousands of users. My work included user management, location-based features, in-app currency and rewards, and push notifications.",
         description: {listItems: [
@@ -48,6 +63,7 @@ const experiences = [
         role: "Full Stack Developer",
         company: "eBusiness consultancy",
         logo: "/bogozi-attila.png",
+        link: "https://bogozi.com/",
         period: "May 2024 - Apr 2025",
         summary: "Collaborated on multiple projects with bogozi.com, a Transylvanian eBusiness consultancy, contributing to the development of a community-focused search platform, a WordPress-like CMS for eCommerce, and advanced webshop customizations. Delivered solutions that streamlined workflows, minimized manual tasks, and enabled non-technical users to build and manage their own online stores.",
         description: {listItems: [
@@ -73,12 +89,39 @@ export default function Experience() {
                 Experience
             </Typography>
 
-            <Timeline position="alternate">
+            <Timeline
+                position="alternate"
+                sx={(theme) => ({
+                    px: { xs: 0, sm: 2 },
+                    // Alternate splits the row in half. On a phone that leaves
+                    // the card too narrow, so keep the rail on the left and
+                    // give the card the rest of the width.
+                    [theme.breakpoints.down("sm")]: {
+                        "& .MuiTimelineItem-root": {
+                            minHeight: 70,
+                        },
+                        "& .MuiTimelineItem-positionAlternate:nth-of-type(even), & .MuiTimelineItem-positionAlternate:nth-of-type(odd)": {
+                            flexDirection: "row",
+                        },
+                        "& .MuiTimelineItem-root::before": {
+                            display: "none",
+                        },
+                        "& .MuiTimelineContent-root": {
+                            textAlign: "left",
+                            px: 1.5,
+                        },
+                    },
+                })}
+            >
                 {experiences.map((exp, index) => (
                     <TimelineItem key={index}>
-                        {/* Time period */}
+                        {/* Time period sits opposite the card on desktop only */}
                         <TimelineOppositeContent
-                            sx={{ m: "auto 0", fontSize: { xs: "0.85rem", sm: "1rem", md: "1.2rem" } }}
+                            sx={{
+                                m: "auto 0",
+                                display: { xs: "none", sm: "block" },
+                                fontSize: { sm: "1rem", md: "1.2rem" },
+                            }}
                             align="right"
                             variant="body2"
                             color="text.secondary"
@@ -95,7 +138,14 @@ export default function Experience() {
                         {/* Experience details */}
                         <TimelineContent sx={{ py: "12px", px: 2 }}>
                             <Card sx={{ borderRadius: 3, boxShadow: 3, textAlign: "left" }}>
-                                <CardContent>
+                                <CardContent sx={{ px: { xs: 1.5, sm: 2 }, "&:last-child": { pb: { xs: 1.5, sm: 2 } } }}>
+                                    <Typography
+                                        variant="body2"
+                                        color="text.secondary"
+                                        sx={{ display: { xs: "block", sm: "none" }, mb: 0.5, fontSize: "0.8rem" }}
+                                    >
+                                        {exp.period}
+                                    </Typography>
                                     <Typography variant="h6" fontWeight="bold" sx={{ fontSize: { xs: "1rem", sm: "1.25rem", md: "1.5rem" } }}>
                                         {exp.role}
                                     </Typography>
@@ -110,9 +160,23 @@ export default function Experience() {
                                             alt={`${exp.company} logo`}
                                             sx={{ width: 24, height: 24, objectFit: "contain" }}
                                         />
-                                        {exp.company}
+                                        <Link
+                                            href={exp.link}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            color="inherit"
+                                            underline="none"
+                                            sx={{
+                                                cursor: "pointer",
+                                                "&:hover": {
+                                                    color: "primary.main",
+                                                },
+                                            }}
+                                        >
+                                            {exp.company}
+                                        </Link>
                                     </Typography>
-                                    <Typography component="div" variant="body2" sx={{ mt: 1, fontSize: { xs: "0.6rem", sm: "0.8rem", md: "1rem" } }}>
+                                    <Typography component="div" variant="body2" sx={{ mt: 1, fontSize: { xs: "0.875rem", sm: "0.8rem", md: "1rem" } }}>
                                         {exp.summary}
 
                                         {/* Expandable description */}
@@ -122,7 +186,7 @@ export default function Experience() {
                                                     {exp.description.listItems.map((item, i) => (
                                                         <li key={i}>
                                                             <Typography variant="body2" sx={{ fontSize: { 
-                                                                xs: "0.6rem", sm: "0.8rem", md: "1rem" } }}>{item}</Typography>
+                                                                xs: "0.875rem", sm: "0.8rem", md: "1rem" } }}>{item}</Typography>
                                                         </li>
                                                     ))}
                                                 </Box>
@@ -132,7 +196,7 @@ export default function Experience() {
                                                 <Box sx={{ mt: 2, display: "flex", flexWrap: "wrap", gap: 1 }}>
                                                     {exp.description.techStack.map((tech, i) => (
                                                         <Chip key={i} label={tech} size="small" color="primary" sx={{
-                                                            fontSize: { xs: "0.6rem", sm: "0.8rem", md: "1rem" },
+                                                            fontSize: { xs: "0.75rem", sm: "0.8rem", md: "1rem" },
                                                             height: { xs: 20, sm: 24, md: 28 },
                                                         }}/>
                                                     ))}

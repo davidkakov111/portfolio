@@ -41,7 +41,7 @@ export default function Projects() {
             <Typography variant="h4" sx={{ fontWeight: "bold", textAlign: "center", mb: 4 }}>
                 Projects
             </Typography>
-            <Box sx={{ position: "relative", overflow: "hidden" }}>
+            <Box sx={{ position: "relative" }}>
                 <AnimatePresence mode="wait">
                     <motion.div
                         key={page}

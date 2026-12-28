@@ -1,4 +1,77 @@
-export const projects = [
+type Project = {
+    title: string;
+    description: string;
+    descriptionHtml: string;
+    slug: string;
+    image: string;
+    tags: string[];
+    techStack: string[];
+    link: string;
+    code: {link: string, label: string}[];
+    isGame: boolean;
+};
+
+export const projects: Project[] = [
+    {
+        title: "Satellite Tester Application",
+        description: "Built a tester application for satellite on-board computer hardware. Architected and developed its Dockerized TypeScript/Node.js microservices and Next.js frontend, working across requirements, implementation, documentation, testing and V&V.",
+        descriptionHtml: `
+            <p>
+                <strong>Satellite Tester Application</strong> is a platform for testing satellite on-board computer hardware. Operators use it to run and monitor tests on directly connected hardware and to record the results. It was built to be compatible with an existing Software Validation Facility.
+            </p>
+
+            <h4>Architecture</h4>
+            <ul>
+                <li>TypeScript and Node.js microservices communicating through a message bus.</li>
+                <li>Next.js (React) operator interface.</li>
+                <li>PostgreSQL with TimescaleDB for test events and measurements, accessed through Prisma.</li>
+                <li>Keycloak authentication.</li>
+                <li>Dockerized services.</li>
+            </ul>
+
+            <h4>My Role & Contributions</h4>
+            <ul>
+                <li>Architected and built the host-side platform as a full-stack developer.</li>
+                <li>Implemented the backend microservices, operator interface and communication with the connected hardware.</li>
+                <li>Developed the platform for compatibility with the existing Software Validation Facility.</li>
+                <li>Handled requirements and technical documentation according to the applicable ECSS standards.</li>
+                <li>Worked across the full development lifecycle, including testing and V&V activities.</li>
+            </ul>
+        `,
+        slug: "satellite-tester-application",
+        image: "/satellite-tester.webp",
+        tags: ["TypeScript", "Next.js", "Node.js", "PostgreSQL"],
+        techStack: ["TypeScript", "Node.js", "Next.js", "React", "NATS", "Protocol Buffers", "PostgreSQL", "TimescaleDB", "Prisma", "Keycloak", "Docker"],
+        link: "https://www.skyint.io/projects/grtest-modular-test-system",
+        code: [],
+        isGame: false,
+    },
+    {
+        title: "Environmental Lab Automation",
+        description: "Manual lab workflows caused delays and inefficiencies in processing environmental data. I built a full-stack web platform that automated data entry, report generation, and analytics, reducing processing time by 50% and enabling real-time pollution monitoring for faster, data-driven decision-making.",
+        descriptionHtml: `
+            <p>
+                <strong>Environmental Lab Automation</strong> addresses inefficiencies in manual lab data management. 
+                By automating data collection, Excel imports, and DOCX report generation, it cut reporting and processing time by <strong>50%</strong> 
+                while providing real-time dashboards for environmental monitoring.
+            </p>
+            <h4>My Role</h4>
+            <ul>
+                <li>Architected and built the full-stack platform end-to-end, including database, backend, and frontend, using Next.js (React - Node.js) and PostgreSQL.</li>
+                <li>Designed the database and server to handle multiple workflow types, including form-based data entry and adapter-based imports, storing diverse lab data with complex relationships.</li>
+                <li>Implemented automated report generation in official DOCX formats by dynamically patching templates with database content, ensuring compliance and saving manual effort.</li>
+                <li>Developed real-time dashboards with advanced statistics and visualizations to provide actionable insights on pollution and lab performance.</li>
+                <li>Delivered a fully automated, scalable system that reduced manual reporting and data processing by over 50%, enabling faster, data-driven decisions.</li>
+            </ul>
+        `,
+        slug: 'environmental-lab-automation',
+        image: "/metrix.png", 
+        tags: ["Next.js", "PostgreSQL"],
+        techStack: ["Next.js", "React", "Node.js", "PostgreSQL", "Prisma", "Docker"],
+        link: "https://www.skyint.io/projects/intergeo-metrix",
+        code: [],
+        isGame: false,
+    },
     {
         title: "AI Document Generator",
         description: "Built an AI-assisted document generation system that transforms technical requirements into structured engineering documents, reducing hours of repetitive manual work while maintaining a consistent document structure. Designed for ECSS-compliant aerospace documentation, but based on techniques applicable to large-scale document automation.",
@@ -89,32 +162,6 @@ export const projects = [
         tags: ["React", "Node.js", "PostgreSQL", "Web3"],
         techStack: ["React", "Node.js", "TypeScript", "Web3.js", "Metaplex", "Ethers", "thirdweb", "tronweb", "Ethereum", "Solana", "BSC", "Tron", "NFT", "Paystack", "Nowpayments", "PostgreSQL"],
         link: "https://milliondollarmemecoins.com/",
-        code: [],
-        isGame: false,
-    },
-    {
-        title: "Environmental Lab Automation",
-        description: "Manual lab workflows caused delays and inefficiencies in processing environmental data. I built a full-stack web platform that automated data entry, report generation, and analytics, reducing processing time by 50% and enabling real-time pollution monitoring for faster, data-driven decision-making.",
-        descriptionHtml: `
-            <p>
-                <strong>Environmental Lab Automation</strong> addresses inefficiencies in manual lab data management. 
-                By automating data collection, Excel imports, and DOCX report generation, it cut reporting and processing time by <strong>50%</strong> 
-                while providing real-time dashboards for environmental monitoring. <em>(Private project under client NDA, no public preview available)</em>
-            </p>
-            <h4>My Role</h4>
-            <ul>
-                <li>Architected and built the full-stack platform end-to-end, including database, backend, and frontend, using Next.js (React - Node.js) and PostgreSQL.</li>
-                <li>Designed the database and server to handle multiple workflow types, including form-based data entry and adapter-based imports, storing diverse lab data with complex relationships.</li>
-                <li>Implemented automated report generation in official DOCX formats by dynamically patching templates with database content, ensuring compliance and saving manual effort.</li>
-                <li>Developed real-time dashboards with advanced statistics and visualizations to provide actionable insights on pollution and lab performance.</li>
-                <li>Delivered a fully automated, scalable system that reduced manual reporting and data processing by over 50%, enabling faster, data-driven decisions.</li>
-            </ul>
-        `,
-        slug: 'environmental-lab-automation',
-        image: "/metrix.png", 
-        tags: ["Next.js", "PostgreSQL"],
-        techStack: ["Next.js", "React", "Node.js", "PostgreSQL", "Prisma", "Docker"],
-        link: "",
         code: [],
         isGame: false,
     },
@@ -213,6 +260,29 @@ export const projects = [
         tags: ["Node.js", "React", "OpenAI"],
         techStack: ["Node.js", "React", "TypeScript", "PostgreSQL", "OpenAI"],
         link: "https://szekelyai.vercel.app/",
+        code: [],
+        isGame: false,
+    },
+    {
+        title: "Skyint Website",
+        description: "Designed and developed Skyint's company website using Next.js. Built as a statically generated, SEO-optimized website presenting the company's services, projects, expertise, and work across the European space industry and commercial sectors.",
+        descriptionHtml: `
+            <p>
+                Developed the company website for <strong>Skyint</strong>, a software engineering company working with the European Space Agency and commercial clients.
+            </p>
+
+            <h4>My Role & Contributions</h4>
+            <ul>
+                <li>Designed and developed the website using TypeScript and Next.js with dynamic content.</li>
+                <li>Implemented static site generation (SSG) for fast page delivery and search engine optimization.</li>
+                <li>Structured and presented company information, services, projects, and industry expertise.</li>
+            </ul>
+        `,
+        slug: "skyint-website",
+        image: "/skyint-website.png",
+        tags: ["Next.js", "SEO"],
+        techStack: ["Next.js", "TypeScript"],
+        link: "https://www.skyint.io/",
         code: [],
         isGame: false,
     },
