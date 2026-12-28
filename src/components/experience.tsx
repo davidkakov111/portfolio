@@ -35,8 +35,8 @@ const experiences: Experience[] = [
         period: "Apr 2025 - Present",
         summary: "At Skyint Ltd., I contribute to software development projects for the European Space Agency and commercial clients, including a satellite testing application for the space industry and commercial software applications.",
         description: {listItems: [
-            "Developed the host-side software platform for a satellite avionics testing system, primarily building TypeScript Node.js backend services alongside its React frontend.",
-            "Architected a modular microservice platform with clearly separated services and asynchronous inter-service communication through a message bus.",
+            "Architected and developed the host-side software platform for a satellite avionics testing system, primarily building TypeScript Node.js backend services alongside its React frontend.",
+            "Architected and developed a modular microservice platform with clearly separated services and asynchronous inter-service communication through a message bus.",
             "Implemented data storage and management using PostgreSQL with TimescaleDB extension, including time-series storage for test events and measurements.",
             "Developed Metrix, a commercial laboratory workflow application for field data collection, automated report generation and measurement analysis, reducing manual reporting and data processing time by over 50%.",
             "Designed and developed Skyint's website.",
