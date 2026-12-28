@@ -33,7 +33,8 @@ export default function About() {
                 >
                     I’m David Kovacs — a Full-Stack Developer working primarily in the TypeScript and JavaScript
                     ecosystem. My experience spans the software development lifecycle, with projects 
-                    in the space industry and commercial applications across areas such as SaaS, Web3 and AI.
+                    in the space industry and commercial applications across areas such as SaaS, Web3 and AI. 
+                    I bring the quality discipline of space projects to all my work.
                 </Typography>
             </Container>
         </Box>
