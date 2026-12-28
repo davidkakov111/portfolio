@@ -3,16 +3,16 @@ import { useEffect, useRef, useState } from "react";
 
 // Tech stack logos
 const logos = [
-    { src: "/logos/js.png", alt: "JavaScript", link: "https://www.javascript.com/", isDark: true, isLight: true },
-    { src: "/logos/ts.png", alt: "TypeScript", link: "https://www.typescriptlang.org/", isDark: true, isLight: true },
-    { src: "/logos/nodejs.png", alt: "Node.js", link: "https://nodejs.org/", isDark: true, isLight: true },
-    { src: "/logos/react.png", alt: "React", link: "https://react.dev/", isDark: true, isLight: true },
-    { src: "/logos/angular.png", alt: "Angular", link: "https://angular.dev/", isDark: true, isLight: true },
-    { src: "/logos/nextjs-white.png", alt: "Next.js", link: "https://nextjs.org/", isDark: true, isLight: false },
-    { src: "/logos/nextjs-black.png", alt: "Next.js", link: "https://nextjs.org/", isDark: false, isLight: true },
-    { src: "/logos/db.png", alt: "Database", link: "https://en.wikipedia.org/wiki/Database", isDark: true, isLight: true },
-    { src: "/logos/git.png", alt: "Git", link: "https://git-scm.com/", isDark: true, isLight: true },
-    { src: "/logos/docker.png", alt: "Docker", link: "https://www.docker.com/", isDark: true, isLight: true },
+    { src: "/logos/js.webp", alt: "JavaScript", link: "https://www.javascript.com/", isDark: true, isLight: true },
+    { src: "/logos/ts.webp", alt: "TypeScript", link: "https://www.typescriptlang.org/", isDark: true, isLight: true },
+    { src: "/logos/nodejs.webp", alt: "Node.js", link: "https://nodejs.org/", isDark: true, isLight: true },
+    { src: "/logos/react.webp", alt: "React", link: "https://react.dev/", isDark: true, isLight: true },
+    { src: "/logos/angular.webp", alt: "Angular", link: "https://angular.dev/", isDark: true, isLight: true },
+    { src: "/logos/nextjs-white.webp", alt: "Next.js", link: "https://nextjs.org/", isDark: true, isLight: false },
+    { src: "/logos/nextjs-black.webp", alt: "Next.js", link: "https://nextjs.org/", isDark: false, isLight: true },
+    { src: "/logos/db.webp", alt: "Database", link: "https://en.wikipedia.org/wiki/Database", isDark: true, isLight: true },
+    { src: "/logos/git.webp", alt: "Git", link: "https://git-scm.com/", isDark: true, isLight: true },
+    { src: "/logos/docker.webp", alt: "Docker", link: "https://www.docker.com/", isDark: true, isLight: true },
 ];
 
 type TechCarouselProps = {

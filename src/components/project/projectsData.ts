@@ -65,7 +65,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: 'environmental-lab-automation',
-        image: "/metrix.png", 
+        image: "/metrix.webp", 
         tags: ["Next.js", "PostgreSQL"],
         techStack: ["Next.js", "React", "Node.js", "PostgreSQL", "Prisma", "Docker"],
         link: "https://www.skyint.io/projects/intergeo-metrix",
@@ -112,7 +112,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: "ai-document-generator",
-        image: "/ecss-doc-gen.png",
+        image: "/ecss-doc-gen.webp",
         tags: ["AI", "React", "Node.js", "PostgreSQL"],
         techStack: ["LLMs", "TypeScript", "React", "Node.js", "Prompt Engineering", "Document Processing", "PostgreSQL"],
         link: "https://ecssdoc.vercel.app",
@@ -158,7 +158,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: 'million-dollar-memecoins',
-        image: "/million-dollar-memecoins.png",
+        image: "/million-dollar-memecoins.webp",
         tags: ["React", "Node.js", "PostgreSQL", "Web3"],
         techStack: ["React", "Node.js", "TypeScript", "Web3.js", "Metaplex", "Ethers", "thirdweb", "tronweb", "Ethereum", "Solana", "BSC", "Tron", "NFT", "Paystack", "Nowpayments", "PostgreSQL"],
         link: "https://milliondollarmemecoins.com/",
@@ -213,7 +213,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: 'chainportal',
-        image: "/logos/chainportal.jpeg",
+        image: "/logos/chainportal.webp",
         tags: ["Node.js", "Angular", "PostgreSQL", "Web3"],
         techStack: ['Angular', 'Nest.js', 'Node.js', 'PostgreSQL', 'Prisma', 'Docker', 'WebSockets', 'Ethereum', 'Solana', 'IPFS'],
         link: "https://chainportal.vercel.app",
@@ -256,7 +256,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: 'szekely-ai',
-        image: "/szekelyai.png",
+        image: "/szekelyai.webp",
         tags: ["Node.js", "React", "OpenAI"],
         techStack: ["Node.js", "React", "TypeScript", "PostgreSQL", "OpenAI"],
         link: "https://szekelyai.vercel.app/",
@@ -279,7 +279,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: "skyint-website",
-        image: "/skyint-website.png",
+        image: "/skyint-website.webp",
         tags: ["Next.js", "SEO"],
         techStack: ["Next.js", "TypeScript"],
         link: "https://www.skyint.io/",
@@ -332,7 +332,7 @@ export const projects: Project[] = [
 
         `,
         slug: 'solana-mystery-box-shop',
-        image: "/solana.jpeg",
+        image: "/solana.webp",
         tags: ["Next.js", "Django", "PostgreSQL", "Web3"],
         techStack: ["Next.js", "JavaScript", "Web3.js", "Django", "Python", "Solana SDK", "PostgreSQL"],
         link: "https://solanamysterybox.vercel.app/",
@@ -356,7 +356,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: 'hockey-lineup-analyzer',
-        image: "/hockey-analyzer.png",
+        image: "/hockey-analyzer.webp",
         tags: ["React", "TypeScript"],
         techStack: ["React", "TypeScript", "ShadCN UI", "Charts", "Data visualization"],
         link: "",
@@ -401,7 +401,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: 'movie-catalog',
-        image: "/movie.png",
+        image: "/movie.webp",
         tags: ["Next.js", "PostgreSQL"],
         techStack: [
             "Next.js",
@@ -429,7 +429,7 @@ export const projects: Project[] = [
             </p>
         `,
         slug: 'investment-analytics',
-        image: "/investment.png",
+        image: "/investment.webp",
         tags: ["React", "Node.js", "PostgreSQL"],
         techStack:  ["TypeScript", "React", "Tailwind CSS", "Node.js", "PostgreSQL"],
         link: "https://romaniancryptoinvestmenttracker.vercel.app",
@@ -457,7 +457,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: 'fullstack-skeleton',
-        image: "/fullstack-skeleton.png",
+        image: "/fullstack-skeleton.webp",
         tags: ["Node.js", "React"],
         techStack: ["Node.js", "Express", "TypeScript", "React", "Material UI", "Passport.js", "Prisma", "PostgreSQL"],
         link: "",
@@ -488,7 +488,7 @@ export const projects: Project[] = [
             </ul>
         `,
         slug: 'szekely-google',
-        image: "/szekely-google.png",
+        image: "/szekely-google.webp",
         tags: ["Node.js", "Angular", "MySQL"],
         techStack: ["Node.js", "Angular", "TypeScript", "MySQL"],
         link: "",
@@ -533,7 +533,7 @@ export const projects: Project[] = [
             </p>
         `,
         slug: 'animal-invasion',
-        image: "/logos/arcade.jpeg",
+        image: "/logos/arcade.webp",
         tags: ["Arcade", "Python"],
         techStack: ["Arcade", "Python"],
         link: "",

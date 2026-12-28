@@ -31,7 +31,7 @@ For instructions on creating a compatible 3D character, see [3D Setup Guide](./3
 
 ## 📸 Preview
 
-![Portfolio Preview](./public/preview.jpeg)
+![Portfolio Preview](./public/preview.webp)
 
 ## 📬 Contact
 

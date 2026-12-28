@@ -30,7 +30,7 @@ const experiences: Experience[] = [
     {
         role: "Full Stack Developer",
         company: "Skyint Ltd.",
-        logo: "/skyintio_logo.png",
+        logo: "/skyintio_logo.webp",
         link: "https://www.skyint.io/",
         period: "Apr 2025 - Present",
         summary: "At Skyint Ltd., I contribute to software development projects for the European Space Agency and commercial clients, including a satellite testing application for the space industry and commercial software applications.",
@@ -62,7 +62,7 @@ const experiences: Experience[] = [
     {
         role: "Full Stack Developer",
         company: "eBusiness consultancy",
-        logo: "/bogozi-attila.png",
+        logo: "/bogozi-attila.webp",
         link: "https://bogozi.com/",
         period: "May 2024 - Apr 2025",
         summary: "Collaborated on multiple projects with bogozi.com, a Transylvanian eBusiness consultancy, contributing to the development of a community-focused search platform, a WordPress-like CMS for eCommerce, and advanced webshop customizations. Delivered solutions that streamlined workflows, minimized manual tasks, and enabled non-technical users to build and manage their own online stores.",
