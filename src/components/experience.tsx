@@ -28,7 +28,7 @@ type Experience = {
 // Example data
 const experiences: Experience[] = [
     {
-        role: "Full Stack Developer",
+        role: "Full-Stack Developer",
         company: "Skyint Ltd.",
         logo: "/skyintio_logo.webp",
         link: "https://www.skyint.io/",
@@ -60,7 +60,7 @@ const experiences: Experience[] = [
         ], techStack: ['Node.js', 'NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Docker']},
     },
     {
-        role: "Full Stack Developer",
+        role: "Full-Stack Developer",
         company: "eBusiness consultancy",
         logo: "/bogozi-attila.webp",
         link: "https://bogozi.com/",
