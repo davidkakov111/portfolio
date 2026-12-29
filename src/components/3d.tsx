@@ -34,14 +34,18 @@ function Model({ url }: { url: string }) {
     useFrame(() => {
         if (headBone) {
             // map mouse coordinates to angles
-            const rotY = (mouse.x * 0.7); // left-right
-            const rotX = -0.3 + (-mouse.y * 0.6); // up-down
+            const rotY = 0.2 + (mouse.x * 0.7); // left-right
+            const rotX = -0.1 + (-mouse.y * 0.6); // up-down
 
             headBone.rotation.set(rotX, rotY, 0); // set head rotation directly
         }
     });
-
-    return <primitive object={scene} />; 
+ 
+    return (
+        <group position={[0, -0.13, 0]}>
+            <primitive object={scene} />
+        </group>
+    );
 }
 
 // Main component to render the 3D scene
@@ -52,16 +56,11 @@ export default function Object3D({largeWidth = true}: {largeWidth: boolean}) {
             gl={{ alpha: true }} // allows transparency
             camera={{ position: [
                 0, // x 
-                1, // y
+                0, // y
                 3  // z
-            ], fov: 11.5 }}
+            ], fov: 15.5 }}
         >
-            <ambientLight intensity={0.9} />
-            <directionalLight position={[
-                5, // x 
-                5, // y
-                5  // z
-            ]} intensity={1} />
+            <ambientLight intensity={2} />
             <Suspense fallback={<LoaderSpinner />}>
                 <Model url={modelPath} />
             </Suspense>

@@ -1,6 +1,24 @@
 # Step-by-step process to prepare a 3D character for the website
 ## 1. Capture your model:
-Use a 3D scanner (Polycam, photos, or video) to create a mesh of your upper body.
+Use a 3D scanning app to create an upper-body mesh in `.glb` format.
+
+**Polycam settings:**
+- Capture mode: Object
+- Capture method: Video (Auto)
+- Processing: Photogrammetry
+- Detail: Full
+- Object Masking: On
+
+**Capture tips:**
+- Use soft, diffused lighting (an overcast day outdoors works well).
+- Keep the subject completely still throughout the scan.
+- Capture at least three circles around the subject:
+  1. From below.
+  2. At eye level.
+  3. From above, including the top of the head.
+- Keep the entire upper body in frame and maintain consistent lighting.
+
+Polycam allows up to 150 images per object for free. However, more images don't necessarily mean better results. Balance detail and sharpness against capture time and the subject's ability to remain still. Stop when the model is sufficiently detailed and sharp for your needs.
 
 ## 2. Import into Blender:
 Open the mesh in Blender Desktop.
