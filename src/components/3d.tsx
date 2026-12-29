@@ -1,18 +1,19 @@
-import { Suspense, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
-import { LoaderSpinner } from "./shared";
+import { Box } from "@mui/material";
 
 const modelPath = '/david.glb';
 useGLTF.preload(modelPath);
 
 // Define the Model component to load and display a 3D model
-function Model({ url }: { url: string }) {
+function Model({ url, onLoad }: { url: string, onLoad: () => void }) {
     const [mouse, setMouse] = useState({ x: 0, y: 0 }); 
     
     // Access the head bone of the model
     const { scene } = useGLTF(url, true); 
+    onLoad();
     const mesh = scene.getObjectByProperty('type', 'SkinnedMesh') as THREE.SkinnedMesh;
     const skeleton = mesh.skeleton;
     const headBone = skeleton.getBoneByName('head');
@@ -34,8 +35,8 @@ function Model({ url }: { url: string }) {
     useFrame(() => {
         if (headBone) {
             // map mouse coordinates to angles
-            const rotY = 0.2 + (mouse.x * 0.7); // left-right
-            const rotX = -0.1 + (-mouse.y * 0.6); // up-down
+            const rotY = 0.2 + (mouse.x * 0.5); // left-right
+            const rotX = -0.10 + (-mouse.y * 0.45); // up-down
 
             headBone.rotation.set(rotX, rotY, 0); // set head rotation directly
         }
@@ -50,20 +51,29 @@ function Model({ url }: { url: string }) {
 
 // Main component to render the 3D scene
 export default function Object3D({largeWidth = true}: {largeWidth: boolean}) {
+    const [loaded, setLoaded] = useState(false);
+
     return (
-        <Canvas
-            style={{ width: "100%", height: largeWidth ? "85vh" : "50vh" }} 
-            gl={{ alpha: true }} // allows transparency
-            camera={{ position: [
-                0, // x 
-                0, // y
-                3  // z
-            ], fov: 15.5 }}
+        <Box
+            sx={{
+                position: "relative",
+                width: "100%",
+                height: largeWidth ? "85vh" : "50vh"
+            }}
         >
-            <ambientLight intensity={2} />
-            <Suspense fallback={<LoaderSpinner />}>
-                <Model url={modelPath} />
-            </Suspense>
-        </Canvas>
+            <Canvas
+                style={{
+                    width: "100%",
+                    height: "100%",
+                    opacity: loaded ? 1 : 0,
+                    transition: "opacity 1s ease"
+                }}
+                gl={{ alpha: true }}
+                camera={{ position: [0, 0, 3], fov: 15.5 }}
+            >
+                <ambientLight intensity={2} />
+                <Model url={modelPath} onLoad={() => setLoaded(true)} />
+            </Canvas>
+        </Box>
     );
 }
